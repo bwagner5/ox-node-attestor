@@ -105,6 +105,7 @@ spec:
               path: /healthz
               port: https
               scheme: HTTPS
+            periodSeconds: 2
           {{- with .Values.resources }}
           resources:
             {{- toYaml . | nindent 12 }}
